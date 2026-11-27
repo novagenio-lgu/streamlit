@@ -8,7 +8,7 @@ st.set_page_config(
     page_icon="🚀",
     layout="centered"
 )
-
+st.image("steam.png", use_container_width=True)
 # Endpoint de Cloudflare
 API_URL = "https://fastapi-worker.novagenio.workers.dev/hi"
 
