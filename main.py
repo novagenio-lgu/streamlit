@@ -4,7 +4,7 @@ from urllib.parse import quote
 
 # Configuración de la aplicación
 st.set_page_config(
-    page_title="FastAPI Client",
+    page_title="Front StreamLit - CloudFlare FastAPI Client",
     page_icon="🚀",
     layout="centered"
 )
