@@ -13,7 +13,7 @@ st.set_page_config(
 API_URL = "https://fastapi-worker.novagenio.workers.dev/hi"
 
 # Interfaz
-st.title("🚀 FastAPI - Streamlit Client")
+st.title("🚀 Front StreamLit - CloudFlare FastAPI Client")
 st.write("Introduce tu nombre para consultar la API desplegada en Cloudflare Workers.")
 
 # Entrada del nombre
