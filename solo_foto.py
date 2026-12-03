@@ -1,4 +1,7 @@
 import streamlit as st
+api_foto = os.getenv("API_FOTO", "No configurada")
+
+st.write(api_foto)
 
 st.title("📷 Foto")
 
